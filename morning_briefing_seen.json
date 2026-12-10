@@ -1,10 +1,6 @@
 {
   "https://www.treasury.gov/": "2026-11-23",
   "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html": "2026-11-22",
-  "https://www.eleconomista.com.mx/tecnologia/construir-centro-datos-monterrey-cuesta-18-dallas-20261109-842926.html": "2026-11-09",
-  "https://www.ft.com/content/1b818c16-5197-45f4-857a-49f99a10252f?syn-25a6b1a6=1": "2026-11-09",
-  "https://www.eleconomista.com.mx/empresas/produccion-exportacion-autos-hechos-mexico-sufren-peor-caida-pandemia-20261109-842925.html": "2026-11-09",
-  "https://www.elfinanciero.com.mx/mercados/2026/11/09/peso-dolar-tipo-de-cambio-precio-hoy-9-de-noviembre-de-2026/": "2026-11-09",
   "https://www.ft.com/content/07bdb58c-4557-4def-b8cb-db9be304fd72?syn-25a6b1a6=1": "2026-11-10",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2xldTRyVlBfYXdHRlJDby1FSEpOb05PYVhoTHZkeWExUFJ6LWE5UHpRTFRHbmRoY1RaWVdINnlFTzVTbHF4SHU3ZkVGdENzR3FzOFc2YnBJY3ROaVl1RzhhZ3lHd05QWWhPdjR3emxaM0t0RjNaSzExcTJXSmpwSG1mUUZSZkp0Skl5cU1GdXo?oc=5": "2026-11-10",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlBiSDE5REJPcEZQU0tPcHZnU2RQN0RnanFIV0tsdUYyVS1xNG12NDZSQ2lTZ1plMzM2dWFOYVlxLWtnSXdUZEttWmJZMGExLXJzR2Q0RjRncDZKU3NUZnBJZEkwdlYySFVOcEN1eWFjM0x2a2ZkZ1dZNmlVY1hEOGw2S3poczNSVTBDSnpGb3RkSHFudUVXaEoyd1pQN1dhcHBOSG9NaVRSXzE3TEFJT3FqcDM0aTQ?oc=5": "2026-11-10",
@@ -202,5 +198,12 @@
   "https://www.eleconomista.com.mx/finanzaspersonales/presupuesto-hogar-inflacion-noviembre-guia-ano-20261209-848166.html": "2026-12-09",
   "https://www.elfinanciero.com.mx/economia/2026/12/09/kevin-warsh-alista-sacudida-en-la-fed-que-changes-de-comunicacion-prepara-para-2027/": "2026-12-09",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzS3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5": "2026-12-09",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmVFY3J0VFJ0NUFjUURJSEYzWHRuTF9FUWU2UHpCUUdCYXlFb0U1ek53cFRWd0hUNWU2QUtMTk85ZDVHQWFoZjJ2ZDk5NW5LS2pOR2IzYUZiLU9qMzlGYUljNTVhMHlGOXZPb1M5blN2VVJOTFNnQ1pqWXlVQmpSWGdPbVkzd2lrZVZWUQ?oc=5": "2026-12-09"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmVFY3J0VFJ0NUFjUURJSEYzWHRuTF9FUWU2UHpCUUdCYXlFb0U1ek53cFRWd0hUNWU2QUtMTk85ZDVHQWFoZjJ2ZDk5NW5LS2pOR2IzYUZiLU9qMzlGYUljNTVhMHlGOXZPb1M5blN2VVJOTFNnQ1pqWXlVQmpSWGdPbVkzd2lrZVZWUQ?oc=5": "2026-12-09",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2NOODB2YlRjdFJKSG02Ymwya1BvdjVnZXJOSDcxcWMtRmJEcWFDVW9QQk9pNk5tZ2ZLQmFUOFJDZURxa21jRXIzZml4cl81TGRaM2ZPUG5vendQZkJxUHg1UURZQklka2hmQkRDSUxuMlFrUkVxQVFmUms0UGhJUERVQ2J6RktxVWdHUS13ZXVTMnBmUGl3eVRvcl9JVUhoSExRWTdLUQ?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1dzSkVodEYtLVo5aGZQdWMyWS10eTZkU1JLaG9lMTB4VUVkdnowN0VtN1E2eVJVWmpXV3JTa1FJdVo2TGdlbXpZWENyUTZtUjlma0p0U2Z1RHd5aUk1cTQ4SWQ1bS0yZEsydWFMNXl6WjRYb2pvbTNCOU83LWRzMjhlZl9sWk9LNVJRVFhyaHpYZGRiT2t1MmdQS1lFM29JV093ZDZoU2xyZGZ1Ynp4RzVnODU?oc=5": "2026-12-10",
+  "https://www.elfinanciero.com.mx/mercados/2026/12/10/peso-dolar-tipo-de-cambio-hoy-10-de-diciembre-de-2026/": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHFEcElTeWdyZy1sVlZZTUJOSmFnclM1anc3VERoS2ZuR2FNS2RlaVdrOEdjbW81ajYzYmlhbmNOb3pmX2pZeVk5bHZoSkl1SXBiRkxVREZmWHlPa2twdzZUM0JPMGsyc0V6TTlOa3FYdnhrWGVmekJiSWtNMEFfeGRISW1BNGJRSVNEVlFLdjNZQVlLMEphblc1R09vVDJZUTlaeFRxX1U?oc=5": "2026-12-10",
+  "https://www.elfinanciero.com.mx/nacional/2026/12/10/costo-de-seguros-medicos-mayores-tendra-tope-en-mexico-esta-es-la-propuesta-de-sheinbaum/": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3JoMzAzZTZtYktKYmF0eWhKb0dTemVpYWE2ZjJ6T0hNWTRlVzRDWEh6RG9KdjhRREdxZ1VyQS1jcGVXNkxLZGh4ZVBaWUM2ZmV5c2dUQXVxYkRWeDlKUlRKM2JIMm1FcXNEM3cwVm5QQVJLNjhJM2VhM2xNV0YtMUhhWQ?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5": "2026-12-10"
 }
