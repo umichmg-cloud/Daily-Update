@@ -1,13 +1,5 @@
 {
   "https://www.treasury.gov/": "2026-11-23",
-  "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html": "2026-11-22",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTXQ4eWJVYlNZMnR6SHVqUjdQbUk5X3FzZjExanNqTHc2RmVUX0lYVWQ1SW51V0VVUDVoeHBITUhWWjNXSEFRZW1YaFU2TkJaazQxY2FZZTc4MmlqOUMyRGhEdlRoUmhTeENna29nOEU0OXBKbm5rWC1OVmdCRnpsS21oQ0hmZncwZUNWdEt3aTRSQkwzbVBUd3VCMGNnNmRjamJDbjRvbw?oc=5": "2026-11-22",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjIxMlZVeTJjMm9DQlZwdWRjblpRdXdqcWdPU0VUWVd4czEzMVRJcV92UjJLaklVWVdPMFh1aUZSQWpRU29UdFZYOWMxRmpVZ3dRMTMxTG9fUnhRaUJFZmpfcnNvcGNPU01SRHFIdy1Tc2QwOWd2Q3FZbEpXWXhYaHhLdi1TMUs2RHVYblRhYlVNRjRRLUd2OUtOMTlIN1k0MFNOamF4QndqOWJHd00xVExR?oc=5": "2026-11-22",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEtmTmdhWjZvZTJWLWxnU1hkRlU4OEl6dENEYThqM1lWNDRRUWwzUW51UWFCTGs0Y2RYNjRHaldUNXBuY3BHdFVKUUdMZVVCVFRTTENnR0ZLRTBpc1pOeFdib0c5TW4yYTRpdDZnaVJRSzY2aVNHZ0ItOWw0MDhzSzBlNDFHdWQ0Zk1HUzE4T3hhaXdrVzRBSXBMcXlNakVLUlVyS0J3NXpFWFBHNmhVcA?oc=5": "2026-11-22",
-  "https://www.ft.com/content/c269cf3e-2275-4244-9a86-f412c8521b4f?syn-25a6b1a6=1": "2026-11-22",
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxMa2oxazhYbzZKejJYbVJkbTNCQTNPeW5kVVFPbHp3QUNXS01CQkh6X3JDOGI5NXBWOE5ybHRRV2oxc0txcW5zbFpCZUU4djFKNkFSSE1qQjc0eVNDT1ZTYk1xWlZEa3VWUlhoLVdqZW85aG5ZV2dXUjVqOFV5SzNEbHl1Mld5V2xZV3NOWTJWVFJLZUgydGU0dDc5a2hLY2ZlZktGNmxkTDRfVHhMcUgwdzdUMEtQS2pLNTZhaml3?oc=5": "2026-11-22",
-  "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics": "2026-11-22",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0pwMURCc1diYXRGTmtCaC0tNnZac3RIMEtTT1BCMGxpZ093OTRFdVJpRGx4TW5YRENNTWxpN0dYLTZpQ0ZXOC1sby1jNUtYbVNseHFWN2J3MGFuQjNwa3lOR2F4S1JicENRMzQ1ZWlDMkRyRzk5eG5IcVFpQXkyS0kzYU15a1RCWXNwWERBVFRmbUFZbE80WHhKUmVoejA?oc=5": "2026-11-22",
   "https://www.elfinanciero.com.mx/economia/2026/11/23/solo-2-de-cada-10-empresas-consideran-que-es-buen-momento-para-invertir-en-mexico-coparmex/": "2026-11-23",
   "https://www.elfinanciero.com.mx/economia/2026/11/23/gas-lp-en-mexico-amexgas-advierte-riesgo-para-20-millones-de-hogares-por-precios-maximos/": "2026-11-23",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGhoUnJnMTZmZ3BZVWQweFd2S3hZUlFYTnJMNTRUSEJ4d3R1eWlFc24yV0NfNnRaRHJ6TDNhR0RCbkkyYlFIYjg4QjlIWEtnNVVyaUMxZ21CV2lqRnpvMlZNM0xydXVueG14VWFNdXpwSjdybVl3VmtoRzhvdnZzU2w2WjM1bi11RzREMmFzV0tNTGZTX3RzbVpuX0pVcU1tVHY5M1huQ1RvSENS?oc=5": "2026-11-23",
@@ -170,5 +162,11 @@
   "https://www.elfinanciero.com.mx/economia/2026/12/22/baja-la-tension-por-el-t-mec-anticipan-mas-dinamismo-en-fusiones-y-adquisiciones-en-mexico-en-2027/": "2026-12-22",
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDMyX200ZDdkWE9HYjVPb1Etd3Fhb0p1WlF0cmJJeUNURzdNb1ZNUEpucDNiakhZZExQZUFQajhIempBdUktUTRuODVxeEoyc2pjRHJ6QTZlcHkyRjNpamZQb3VIZHhzZ0VpSjBxZHdlNFFWaUdIWWZ1cjNNM3phTTcxdXJOcnRYNFZvRnNZOHMxd3BWQzhsYU1PUjdMUlFkbTRVcnl6ZFJCODZNZjhxc3lWZFhUQS1kQXlrMmVXNTZTOGpGeld1aEZnRQ?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5": "2026-12-22",
-  "https://www.elfinanciero.com.mx/economia/2026/12/22/tienes-tanque-de-gasolina-para-tu-empresa-este-es-el-tramite-que-debes-hacer-antes-de-2027/": "2026-12-22"
+  "https://www.elfinanciero.com.mx/economia/2026/12/22/tienes-tanque-de-gasolina-para-tu-empresa-este-es-el-tramite-que-debes-hacer-antes-de-2027/": "2026-12-22",
+  "https://www.eleconomista.com.mx/economia/inflacion-estados-unidos-modero-noviembre-descenso-costos-energeticos-20261223-850426.html": "2026-12-23",
+  "https://www.eleconomista.com.mx/mercados/peso-mexicano-cae-frente-dolar-mercados-digieren-datos-inflacion-mexico-eu-20261223-850427.html": "2026-12-23",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV0tCM3pONlJ1akNjeUpIYWI3dkF3TGlXU3RUYkthc2FSbGU0Y3R6UmQ4R3NYQW9wLUlna015SHFRUWRkX25lTkE1U0t5aHFzZTdveXZfMHZjS05MZ1gzRUJpNm1rUmxjQlFOTG41UXJvdlVuRWdaNFVJX2w0WU1ubkVveVBib3lzdnhvck9nNUwyVDhtUXA0OVNoaTBzeU9LWmNvNFZOcGtINkpTTEdOWmRtc0t3cHcySnVPUmFtajZYZzQ2cU9ZWWNfYUFxNkNiRDNiUHA2MFY?oc=5": "2026-12-23",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkl1dTBXSVp3TlRFMWFKVDZPUkV2Q1o5bk1DaFR4cWdoNHlxTUJWLWo5UklESDhnMjBzMmp5WkFpaUgtOGlvOUlocXBfeW9SbXRHQWFVbUlPRE9tSFlUeWFUTi1LeEdCdmNfcGxrMDVpX2hTZGR6UDdzcGlITkpYSFhmdTRRd0ozMktidVd6eE9FLVhwWTJyUENfRzl5QS1qWmdaZzMteG5ldDl0R283U3NaNXM?oc=5": "2026-12-23",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVld0ZlJZbFBXdDQxWHd6TWlTUTVrQ0JXSEdNSDROMDBPMnl5WTNha3ItaVhSb1FIUDZMYVRwY1BIMDlfYjNDZXB1c2ljUTk3dE5US1hUS2JreHd3Tl9KakZJRjRaNDBIdVhTRkQzczAtZUNrdzVsVmFfWWxOelhzOS1LTlhHM3BOaUVyNHN0ekFoWFJNZjNyVUZ6YzFkQjhiMTEtYmhscDZpTUZWbEw4U2gwYnNFT2s?oc=5": "2026-12-23",
+  "https://www.elfinanciero.com.mx/mundo/2026/12/23/taiwan-duda-del-plan-de-mexico-para-declarar-envios-de-chips-podria-no-cumplir-las-normas-de-eu/": "2026-12-23"
 }
