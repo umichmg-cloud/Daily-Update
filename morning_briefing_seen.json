@@ -1,11 +1,4 @@
 {
-  "https://www.bloomberg.com/markets/rates-bonds/government-bonds/us": "2026-11-30",
-  "https://www.elfinanciero.com.mx/mercados/2026/11/30/peso-dolar-tipo-de-cambio-precio-hoy-30-de-noviembre-de-2026/": "2026-11-30",
-  "https://www.elfinanciero.com.mx/bloomberg/2026/11/30/vinfast-fabricante-de-vietnam-comprara-planta-de-nissan-en-aguascalientes/": "2026-11-30",
-  "https://www.eleconomista.com.mx/empresas/danesa-cip-cierra-acuerdo-financiacion-990-millones-dolares-proyecto-solar-campeche-20261130-846543.html": "2026-11-30",
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdE1xMGthaVZlQkJLemxLMkVkYnBMQzZ0Q2VMbV9jV0JCa0VZZlBqOFhaTklnY3o3MUJxWTNEZWU5MUxCRmVHMUtzWS12RzZPM2FYb09qWEc0XzNPYlJuNnE2WFVldkVtVFdBT3pqV1hTSktzZUY1U3R1dzZBMnJvbjB6YUlJa3BEZHBFN05KUTNQWXFyQWdwNl9PcGExWjE0YUk3QmxTQjFQX0tDUUhPZTZHMGFvV2JIbGp3dU9iQnIzZVZua0V3Nw?oc=5": "2026-11-30",
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV29OOWZ6eU9Pb2Z6WEVfQUplTnZoc1pmSnhLQ2QzekxzMWZtM2J0Uzl6d0J2RzNVQ2xvaG5rRF9rNDJkNFplZUFDeTdhVzFJNHR0VXZaUC1yV3doWU13NjlTN00tXzNJT2duaW1STXFWUGdNblpsb2pMTlNVZTFtYUhLTlZqMGhxdVZzVGVmRnNSZnU3VGhuQVhqZHVjdUkxQ0xnMWhJWmhqVU80ZUhzclQzeVFaazh1bFhHemFUNUZ0M2dnWG1r?oc=5": "2026-11-30",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGl4SFJ3OEpvTmJwamI5WmNZdmhRSzlqOVhNbFRlWWVNNEZ5a2hsMU9VTWpITmdmWVE4U2lQUTFIcWRjR2dBNm50VzBhcDE2RHpBYzFIRjNJNE8tMFozeU1nUnFscGduUGIzOHRIN3dWaWZwRlNoelI2RkQ0RzUta3ctSjVkdXdMM3ByME9tT0Q?oc=5": "2026-11-30",
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV2RhVjdiMUhsOTFhd254LUplMlA5MHB2eFF1bGtMVlhCc244SENyNG9BWThJNEg5U3V0MTZzdUZwR05TWjA0bGJMOVJ1RWZLNkZlM2ltNmtvNHpLbWhfT0xkZ25pbXhMQmN6YWRkYk9UY0g5SVdJVUZwM0RVdmpDZFRWVlFIX29GaUZWVS1iWC0xZlhmdEZUS0ktOUNKUEc1dVdvNmM3UDhYVDgyWGh2TTlWRnN2dWx5VV94WHlLQThVOWlhTjcyYlhKRVM4UEhNRkZrZ1Z3aHQyOXM?oc=5": "2026-12-01",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGl4SFJ3OEpvTmJwamI5WmNZdmhRSzlqOVhNbFRlWWVNNEZ5a2hsMU9VTWpITmdmWVE4U2lQUTFIcWRjR2dBNm50VzBhcDE2RHpBYzFIRjNJNE8tMFozeU1nUnFscGduUGIzOHRIN3dWaWZwRlNoelI2ZUY0RzUta3ctSjVkdXdMM3ByME9tT0Q?oc=5": "2026-12-01",
   "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc": "2026-12-01",
@@ -162,5 +155,14 @@
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0pOVmFya2ZjWW14VlN1VUNrZWR0alRGcmZLNWR5SXN6bkJyNEZ1SmVwM002cFpYX1h5akw4S0drSzVlRU93U2NCMnk4SlpHRFpZZGVFZUttWkdqbWtERzE1bGxsSzNXV0U3Mm9SWXpaQWhkOGNLX19qSnJpLXBjN2t3R1c3Z01icGVJbFdNdENEcm0zYW0zdFVnbjFKd2dsSlVxRVY3bW5SSkJGamU4a1lubw?oc=5": "2026-12-30",
   "https://www.elfinanciero.com.mx/economia/2026/12/29/en-riesgo-el-t-mec-ataque-de-eu-a-cuba-eleva-tensiones-con-mexico-y-canada/": "2026-12-30",
   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObDdTaUV0c1MzWHlWTHVyR29LZlVuTUZ5cElZbkluNDg0ZVFFTGFXQlB3RGVSc1pES09OSjcwZzczMEptVFlPcGlxNVNTODZaclpBM2FSNmZiZ0h5VnVRbzZaaDRBODJRZ3l5NFNVT3JDeUs4SlhSX20zUlpHV295UFYxdi1nR0dCN1BMRHlVakZkWThWa1RNMTVaYXhhelVGYktLZ0xvaW9OaDFWU1AxQUNMaDZiREpVNkg0M2FfV3ptNVRzM00xVDVGWnVZRG56TkJVTDlaeTd0aTNDeWNXdXJzZU5KUU5FSHZLRGlCY3lDdW9zbWI1Yg?oc=5": "2026-12-30",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnBhVjNuSjhURlJZVkc2NThhRmxmbGUtWFR1a1hwaGpnUm1oVnhwMURpWGlaVVNVSFVydEQtazFmbnNHcS1SNVJyRE1nc2FqZzRiaGRwU0dtcVF0eWpDMGNXSENnTDJfcFRRYnM2ZjBPblBGS3U2Q0Q2UlZka0hMVkhmamZIQUg1X21WUnRIcjd6QkRMOG53WjRlZVJ0WXNUckpZTEhCdw?oc=5": "2026-12-30"
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnBhVjNuSjhURlJZVkc2NThhRmxmbGUtWFR1a1hwaGpnUm1oVnhwMURpWGlaVVNVSFVydEQtazFmbnNHcS1SNVJyRE1nc2FqZzRiaGRwU0dtcVF0eWpDMGNXSENnTDJfcFRRYnM2ZjBPblBGS3U2Q0Q2UlZka0hMVkhmamZIQUg1X21WUnRIcjd6QkRMOG53WjRlZVJ0WXNUckpZTEhCdw?oc=5": "2026-12-30",
+  "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1": "2026-12-31",
+  "https://www.elfinanciero.com.mx/mercados/2026/12/30/peso-dolar-precio-hoy-30-de-diciembre-de-2026/": "2026-12-31",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWtJRnFEX3VjbkdPQTdicHRhRDk3OEU4dHNJRElwZXRJZ3NpNXNCeTdnckpJaGVZYmpheDBNd1dTTGJNbV9QR09KdEFSZGtmVFE4Vk05SDZMWFZLbW5NZ3BMbHpvTTByanU1MkE3WWdkR3lmQVYwRFVjVDZKa19ZRWF1RXhEWEtLR0pNcm9iUXBPQVRadjV3NEtjYnpOdE5YZTE1TVdaSjE3ZmY4ZXNfYXJoMnM?oc=5": "2026-12-31",
+  "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1": "2026-12-31",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMHRMbXhwT1N1QklIRThDbXpzazBMbmNHekNOOE1DZnExcm9hZjFMU3RVRldCY3BsemQyUlh3YTdGNlJ5SW1nN3A4bWNxSWk4VmRfVjNZQWNNRXRSckJZb09BXzJxal9DY0xkWVA5dW9UWWZTbXFpV0FGSGVzek5YWWpJQkV4MXVm?oc=5": "2026-12-31",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa09zY25JUjhJMVlkellFQm01eWhiSFk0dDN6d19mMmlDZUxNYjZBM2g1bzIxaUZBZ2FFTEcxTkpwaHNlOVV2Q3p2NE5qaEdvZUFnbnktYW5PbnVCS214UjRxcGVwQVFfdTVOSUg2c3JyUk53RnAxejVQN1p4Y0ZKQjVWYnRTNTNSY0pSSXJIQ0FTcmhzYjh6Vm96cVhTU2VuUUE?oc=5": "2026-12-31",
+  "https://www.elfinanciero.com.mx/mercados/2026/12/30/bmv-wall-street-hoy-30-de-diciembre-de-2026/": "2026-12-31",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYk8teVZtQk9uWk4xaDBCTGN3d1hndnIyc01LVlp2VXNEVHM2WnFtWERidTVieVotcE5iemphajE0VExvakdDb0pnbzQ3VGNrMUk1THdQVDBUMWdubExMUWVEa2NOWFR5ODRQOFlYUENmNGphd2toYktzamhOWHZ4Y0o2SkdKSDhMX0pBRXBTdThyWkdORVoyaUoydUt3ZmRkSWtnU2ptUi1TaEF1b3ozMnJ1NHE?oc=5": "2026-12-31",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxONW9pc00zR01MLUVKSVpuRWp3M1ZXLVFpaGwzTVBQM19hNG9xZmNZSVRtNmd1Y2lvS1FMQ2VjT0t3NWdLaW9sZkNFRmxGSDdqb2EtOW9wME5iTW1sb1AwUDlwTm9qVHBCR3ktNUtRekZaeUFwNXNlZHRYcDRxQlFJZGV0eGNHa0lVUDlHbk9QQnRHZw?oc=5": "2026-12-31"
 }
